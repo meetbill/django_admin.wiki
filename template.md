@@ -4,7 +4,9 @@
 
 Django 框架后端默认支持自生内置的一套模板系统 DTL(Django Template Language) 和 有名的 Jinja2 模板系统。当然，也可以从第三方模块中之前其他模板系统。如果没有特殊要求，建议使用 Django 自带的 DTL 模板系统，这也是 django 1.8 之前唯一的内置选项。
 
-TEMPLATE 默认配置
+## 设置 templates 目录
+> * (1) 在 project 下创建 templates
+> * (2) 修改 settings.py  新增搜索 templates 目录
 
 settings.py:
 ```
