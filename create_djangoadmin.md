@@ -1,4 +1,4 @@
-## 创建 djangoadmin
+## 1 创建 djangoadmin
 ```
 ## 安装
 pip install django==1.11
@@ -29,8 +29,8 @@ python manage.py createsuperuser
 
 python manage.py runserver 0.0.0.0:8888
 ```
-
-时区和语言设置
+## 2 其他配置
+### 2.1 时区和语言设置
 
 setting.py
 > * LANGUAGE_CODE = 'zh-Hans'
