@@ -29,3 +29,9 @@ python manage.py createsuperuser
 
 python manage.py runserver 0.0.0.0:8888
 ```
+
+时区和语言设置
+
+setting.py
+> * LANGUAGE_CODE = 'zh-Hans'
+> * TIME_ZONE = 'Asia/Shanghai'
